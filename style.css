@@ -1,8 +1,5 @@
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #ffffff;
-}
+/* Navbar styling */
 
 .navbar {
     border-radius: 0;
@@ -10,34 +7,48 @@ body {
 }
 
 .navbar-brand {
-    font-size: 24px;
+    font-size: 25px;
     font-weight: bold;
 }
 
-.navbar-collapse {
-    border-top: none;
+/* Mobile dropdown styling */
+
+#mobile-menu {
+    background-color: #e6e6e6;
+    border-top: 1px solid #cccccc;
 }
 
-#mobileMenu {
-    background-color: #e7e7e7;
+#mobile-menu ul {
+    margin: 0 -15px;
 }
 
-#mobileMenu li a {
-    color: #333333;
-    font-size: 18px;
+#mobile-menu li {
     border-bottom: 1px solid #cccccc;
 }
 
+#mobile-menu a {
+    color: #333333;
+    font-weight: bold;
+}
+
+/* Main heading */
+
+h1 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Main menu section */
+
 .menu-section {
-    background-color: #999999;
+    background-color: #d9edf7;
     padding: 20px;
     min-height: 1000px;
-    margin-bottom: 20px;
-    color: #000000;
+    margin-bottom: 30px;
 }
 
 .menu-section h2 {
-    font-size: 24px;
+    font-weight: bold;
     margin-bottom: 25px;
 }
 
