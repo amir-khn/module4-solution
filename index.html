@@ -2,80 +2,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Food, LLC - Our Menu</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Bootstrap 3 CSS -->
-  <link rel="stylesheet"
-    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <title>Food, LLC - Our Menu</title>
 
-  <!-- External CSS -->
-  <link rel="stylesheet" href="css/styles.css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+          href="css/bootstrap.min.css">
+
+    <!-- Your external CSS -->
+    <link rel="stylesheet"
+          href="css/styles.css">
 </head>
 
 <body>
 
-  <nav class="navbar navbar-default">
-    <div class="container-fluid">
+    <header>
+        <nav class="navbar navbar-default" id="top">
+            <div class="container-fluid">
 
-      <div class="navbar-header">
-        <button type="button"
-          class="navbar-toggle collapsed visible-xs"
-          data-toggle="collapse"
-          data-target="#mobileMenu"
-          aria-expanded="false">
-          <span class="sr-only">Toggle navigation</span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-        </button>
+                <div class="navbar-header">
 
-        <a class="navbar-brand" href="#">Food, LLC</a>
-      </div>
+                    <a class="navbar-brand" href="#">
+                        Food, LLC
+                    </a>
 
-      <div class="collapse navbar-collapse" id="mobileMenu">
-        <ul class="nav navbar-nav visible-xs">
-          <li class="text-center"><a href="#">Chicken</a></li>
-          <li class="text-center"><a href="#">Beef</a></li>
-          <li class="text-center"><a href="#">Sushi</a></li>
-        </ul>
-      </div>
+                    <!-- Mobile menu button -->
+                    <button type="button"
+                            class="navbar-toggle collapsed visible-xs"
+                            data-toggle="collapse"
+                            data-target="#mobile-menu"
+                            aria-expanded="false">
 
-    </div>
-  </nav>
+                        <span class="sr-only">
+                            Toggle navigation
+                        </span>
 
-  <h1 class="text-center">Our Menu</h1>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
 
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-xs-12">
-        <section class="menu-section">
-          <h2 class="text-center">Chicken</h2>
+                    </button>
 
-          <p>
-            Welcome to Food, LLC! We offer delicious food
-            prepared with fresh ingredients and care.
+                </div>
 
-            Our restaurant is dedicated to providing
-            excellent meals and a wonderful dining
-            experience for everyone.
+                <!-- Mobile dropdown -->
+                <div class="collapse navbar-collapse"
+                     id="mobile-menu">
 
-            Enjoy our special chicken dishes, made with
-            quality ingredients and flavorful recipes.
+                    <ul class="nav navbar-nav visible-xs">
+                        <li>
+                            <a href="#chicken"
+                               class="text-center">
+                                Chicken
+                            </a>
+                        </li>
 
-            Thank you for visiting Food, LLC!
-          </p>
-        </section>
-      </div>
-    </div>
-  </div>
+                        <li>
+                            <a href="#beef"
+                               class="text-center">
+                                Beef
+                            </a>
+                        </li>
 
-  <!-- jQuery -->
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+                        <li>
+                            <a href="#sushi"
+                               class="text-center">
+                                Sushi
+                            </a>
+                        </li>
+                    </ul>
 
-  <!-- Bootstrap JavaScript -->
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1 class="text-center">
+            Our Menu
+        </h1>
+
+        <div class="container-fluid">
+
+            <div class="row">
+
+                <section class="col-xs-12">
+
+                    <div class="menu-section" id="chicken">
+
+                        <h2 class="text-center">
+                            Chicken
+                        </h2>
+
+                        <p>
+                            Welcome to Food, LLC! Our chicken
+                            dishes are prepared with fresh
+                            ingredients and carefully selected
+                            spices. Enjoy delicious meals made
+                            with quality ingredients and served
+                            with care. We believe great food
+                            brings people together. Our menu
+                            offers a variety of flavors for
+                            everyone to enjoy. Whether you are
+                            dining with family or friends, we
+                            hope every visit is memorable.
+                        </p>
+
+                        <p>
+                            Our kitchen is committed to
+                            delivering flavorful meals and a
+                            welcoming dining experience.
+                            Thank you for choosing Food, LLC.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- jQuery -->
+    <script src="js/jquery-2.1.4.min.js"></script>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
 
 </body>
 </html>
